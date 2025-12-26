@@ -1,18 +1,23 @@
-import { fileURLToPath, URL } from 'node:url'
-
+/*
+ * @Author: zhiyixn
+ * @Date: 2025-12-26 16:08:49
+ * @LastEditors: zhiyixn
+ * @LastEditTime: 2025-12-26 16:11:44
+ * @FilePath: /zhiyixn-imghub/vite.config.ts
+ * @Description:
+ *
+ * Copyright (c) 2025 by zhiyixn, All Rights Reserved.
+ */
+import path from 'node:path'
 import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
 import vue from '@vitejs/plugin-vue'
-import vueDevTools from 'vite-plugin-vue-devtools'
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [
-    vue(),
-    vueDevTools(),
-  ],
+  plugins: [vue(), tailwindcss()],
   resolve: {
     alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url))
+      '@': path.resolve(__dirname, './src'),
     },
   },
 })
