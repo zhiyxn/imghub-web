@@ -2,7 +2,7 @@
  * @Author: zhiyixn
  * @Date: 2025-12-26 16:08:49
  * @LastEditors: zhiyixn
- * @LastEditTime: 2025-12-26 16:28:28
+ * @LastEditTime: 2025-12-26 16:36:19
  * @FilePath: /zhiyixn-imghub/vite.config.ts
  * @Description:
  *
@@ -17,6 +17,7 @@ import vue from '@vitejs/plugin-vue'
 export default defineConfig({
   plugins: [vue(), tailwindcss(), AutoImport({ imports: ['vue', 'vue-router', 'pinia'] })],
   server: {
+    port: 3000,
     proxy: {
       '/api': {
         target: 'http://127.0.0.1:8080',
