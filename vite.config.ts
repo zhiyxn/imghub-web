@@ -2,7 +2,7 @@
  * @Author: zhiyixn
  * @Date: 2025-12-26 16:08:49
  * @LastEditors: zhiyixn
- * @LastEditTime: 2025-12-26 16:16:13
+ * @LastEditTime: 2025-12-26 16:28:28
  * @FilePath: /zhiyixn-imghub/vite.config.ts
  * @Description:
  *
@@ -10,11 +10,12 @@
  */
 import path from 'node:path'
 import { defineConfig } from 'vite'
+import AutoImport from 'unplugin-auto-import/vite'
 import tailwindcss from '@tailwindcss/vite'
 import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
-  plugins: [vue(), tailwindcss()],
+  plugins: [vue(), tailwindcss(), AutoImport({ imports: ['vue', 'vue-router', 'pinia'] })],
   server: {
     proxy: {
       '/api': {
