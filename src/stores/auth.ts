@@ -42,8 +42,8 @@ export const useAuthStore = defineStore('auth', {
             method: 'GET',
             url: '/api/manage/check',
           },
-          credentials
-        )
+          credentials,
+        ),
       )
       this.setAdminCredentials(credentials)
     },
@@ -54,8 +54,8 @@ export const useAuthStore = defineStore('auth', {
             method: 'GET',
             url: '/api/manage/check',
           },
-          token
-        )
+          token,
+        ),
       )
       this.setApiToken(token)
     },
@@ -67,8 +67,8 @@ export const useAuthStore = defineStore('auth', {
               method: 'GET',
               url: '/api/manage/check',
             },
-            this.apiToken
-          )
+            this.apiToken,
+          ),
         )
         return
       }
@@ -79,8 +79,8 @@ export const useAuthStore = defineStore('auth', {
               method: 'GET',
               url: '/api/manage/check',
             },
-            this.adminCredentials
-          )
+            this.adminCredentials,
+          ),
         )
         return
       }

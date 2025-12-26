@@ -15,7 +15,7 @@ client.interceptors.response.use(
       // 保留给路由守卫或页面级逻辑处理
     }
     return Promise.reject(error)
-  }
+  },
 )
 
 export function request<T = unknown>(config: AxiosRequestConfig) {

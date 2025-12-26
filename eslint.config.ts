@@ -1,3 +1,13 @@
+/*
+ * @Author: zhiyixn
+ * @Date: 2025-12-26 16:08:49
+ * @LastEditors: zhiyixn
+ * @LastEditTime: 2025-12-26 16:22:45
+ * @FilePath: /zhiyixn-imghub/eslint.config.ts
+ * @Description:
+ *
+ * Copyright (c) 2025 by zhiyixn, All Rights Reserved.
+ */
 import { globalIgnores } from 'eslint/config'
 import { defineConfigWithVueTs, vueTsConfigs } from '@vue/eslint-config-typescript'
 import pluginVue from 'eslint-plugin-vue'
@@ -14,7 +24,7 @@ export default defineConfigWithVueTs(
     files: ['**/*.{ts,mts,tsx,vue}'],
   },
 
-  globalIgnores(['**/dist/**', '**/dist-ssr/**', '**/coverage/**']),
+  globalIgnores(['**/dist/**', '**/dist-ssr/**', '**/coverage/**', '**/src/components/ui/**']),
 
   pluginVue.configs['flat/essential'],
   vueTsConfigs.recommended,
