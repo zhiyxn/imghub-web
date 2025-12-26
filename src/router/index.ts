@@ -2,39 +2,33 @@ import { createRouter, createWebHistory } from 'vue-router'
 import pinia from '@/stores'
 import { useAuthStore } from '@/stores/auth'
 
-const HomeView = () => import('@/views/HomeView.vue')
-const LoginView = () => import('@/views/LoginView.vue')
-const AdminView = () => import('@/views/AdminView.vue')
-const AdminLoginView = () => import('@/views/AdminLoginView.vue')
-const NotFoundView = () => import('@/views/NotFoundView.vue')
-
 const routes = [
   {
     path: '/',
     name: 'home',
-    component: HomeView,
+    component: () => import('@/views/HomeView.vue'),
     meta: { requiresUser: true },
   },
   {
     path: '/login',
     name: 'login',
-    component: LoginView,
+    component: () => import('@/views/LoginView.vue'),
   },
   {
     path: '/admin',
     name: 'admin',
-    component: AdminView,
+    component: () => import('@/views/AdminView.vue'),
     meta: { requiresAdmin: true },
   },
   {
     path: '/admin/login',
     name: 'adminLogin',
-    component: AdminLoginView,
+    component: () => import('@/views/AdminLoginView.vue'),
   },
   {
     path: '/:pathMatch(.*)*',
     name: 'notFound',
-    component: NotFoundView,
+    component: () => import('@/views/NotFoundView.vue'),
   },
 ]
 
