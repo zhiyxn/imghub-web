@@ -1,11 +1,13 @@
-<script setup lang="ts"></script>
-
+<!--
+ * @Author: zhiyixn
+ * @Date: 2025-12-26 16:08:49
+ * @LastEditors: zhiyixn
+ * @LastEditTime: 2025-12-26 16:17:44
+ * @FilePath: /zhiyixn-imghub/src/App.vue
+ * @Description:
+ *
+ * Copyright (c) 2025 by zhiyixn, All Rights Reserved.
+-->
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <RouterView />
 </template>
-
-<style scoped></style>
