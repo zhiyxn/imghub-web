@@ -2,7 +2,7 @@
  * @Author: zhiyixn
  * @Date: 2025-12-26 16:08:49
  * @LastEditors: zhiyixn
- * @LastEditTime: 2025-12-26 16:17:44
+ * @LastEditTime: 2025-12-26 17:07:04
  * @FilePath: /zhiyixn-imghub/src/App.vue
  * @Description:
  *
@@ -10,4 +10,10 @@
 -->
 <template>
   <RouterView />
+  <Toaster position="top-center" richColors />
 </template>
+
+<script lang="ts" setup>
+import 'vue-sonner/style.css'
+import { Toaster } from '@/components/ui/sonner'
+</script>
